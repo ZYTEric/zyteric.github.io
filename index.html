@@ -1,32 +1,223 @@
 <!doctype html>
 <html lang="zh-CN">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="赵彦韬，北京联合大学物联网工程本科生。关注游戏 Agent、基础模型论文与长程交互，记录学习兴趣和工程实践。">
 <meta name="theme-color" content="#14372e">
 <title>赵彦韬 · 个人主页</title>
 <style>
-:root{color-scheme:light;--ink:#192721;--green:#14372e;--muted:#4b6057;--paper:#f5f5ed;--line:#d7dfd3;--lime:#dcf596}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #7d9c37;outline-offset:5px}.wrap{max-width:1080px;padding-inline:28px;margin:auto}.top{background:var(--green);color:#fff}.nav{display:flex;justify-content:space-between;align-items:center;min-height:70px;border-bottom:1px solid #ffffff37;gap:12px}.brand{font-weight:750;text-decoration:none}.links{display:flex;gap:24px;font-size:.92rem}.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr;align-items:center;gap:24px;padding-block:68px 76px}.hero p{max-width:580px;margin:0 0 24px;color:#d4e3d9}.eyebrow{color:var(--lime);font-size:.92rem;margin:0 0 12px}.hero h1{font-size:clamp(3rem,9vw,6rem);line-height:1.06;margin:0 0 18px;letter-spacing:-.045em}.hero strong{color:white}
-main{padding-block:46px 54px}section+section{margin-top:50px}h2{line-height:1.2;font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 19px}h3{line-height:1.35;margin:0 0 8px;font-size:1.2rem}p{margin:0 0 12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}.card p{color:var(--muted);font-size:.96rem;margin-bottom:0}.honors{margin:0;padding:0;list-style:none}.honors li{display:grid;grid-template-columns:1fr auto;gap:14px;border-top:1px solid var(--line);padding:13px 0}.honors strong{color:#31563d}footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.9rem}
-@media(max-width:720px){.wrap{padding-inline:20px}.hero{grid-template-columns:1fr;padding-block:46px}.cards{grid-template-columns:1fr}.links{gap:14px}.honors li{grid-template-columns:1fr;gap:2px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hero p{max-width:710px}.hero .eyebrow{color:var(--lime)}.research{border-left:4px solid #527648;padding:6px 0 6px 20px;max-width:820px}.research p{color:var(--muted)}.research p:last-child{margin-bottom:0}.research a{font-weight:700}.card a{font-weight:650}
+:root {
+  color-scheme: light;
+  --ink: #172620;
+  --muted: #45574d;
+  --forest: #12382d;
+  --accent: #d8ef9c;
+  --paper: #f5f5ed;
+  --surface: #fdfdf8;
+  --line: #d4ddd1;
+  --gutter: clamp(1rem, 4.2vw, 3.25rem);
+  --section-gap: clamp(1.5rem, 4vw, 3.25rem);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.78 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+a { color: inherit; text-underline-offset: .23em; }
+a:hover { text-decoration-thickness: .13em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.wrap {
+  inline-size: min(100%, 74rem);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.top {
+  background: linear-gradient(115deg, #102f27, var(--forest) 70%, #1a4736);
+  color: #f4f9ee;
+}
+
+.nav {
+  padding-block: .75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .3rem 1.5rem;
+}
+
+.brand,
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  text-decoration: none;
+}
+
+.brand { color: var(--accent); font-weight: 750; letter-spacing: .025em; }
+.links { display: flex; flex-wrap: wrap; gap: 0 clamp(.75rem, 2.4vw, 1.75rem); }
+.links a { color: #e8f1e8; font-size: .9rem; }
+.links a:hover { text-decoration: underline; }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(2rem, 6vw, 5rem) clamp(2.5rem, 7vw, 5.5rem);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 var(--gutter) auto;
+  border-top: 1px solid #e8f1e840;
+}
+
+.hero-content { max-inline-size: 46rem; }
+
+.eyebrow {
+  margin: 0 0 .75rem;
+  color: var(--accent);
+  font-size: .92rem;
+  font-weight: 650;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(3rem, 7vw, 5.25rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.hero-intro {
+  margin: 0;
+  max-inline-size: 42rem;
+  color: #d8e7dd;
+  font-size: clamp(1rem, 2.1vw, 1.19rem);
+}
+.hero-intro strong { color: #f8fcf3; font-weight: 670; }
+
+main { padding-block: var(--section-gap); }
+
+.section {
+  display: grid;
+  grid-template-columns: minmax(8.75rem, 10.5rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem clamp(1.5rem, 4vw, 3.5rem);
+  padding-block: var(--section-gap);
+}
+
+.section + .section { border-top: 1px solid var(--line); }
+.section:first-child { padding-block-start: 0; }
+
+h2, h3, p { margin: 0; }
+h2 {
+  color: var(--forest);
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  line-height: 1.3;
+  letter-spacing: -.025em;
+}
+h3 { font-size: 1.12rem; line-height: 1.55; }
+p + p { margin-top: .8rem; }
+
+.research,
+.self-assessment {
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-inline-start: .25rem solid #5b7c57;
+  border-radius: .65rem;
+  background: #edf1e6;
+  color: var(--muted);
+}
+
+.research h3 { margin-bottom: .55rem; color: var(--ink); }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .875rem;
+}
+
+.card {
+  padding: clamp(1rem, 2.3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+
+.card h3 { margin-bottom: .55rem; }
+.card p { color: var(--muted); font-size: .96rem; }
+.card a { color: var(--forest); font-weight: 650; }
+
+.honors { margin: 0; padding: 0; list-style: none; }
+.honors li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .25rem 1.25rem;
+  padding-block: .65rem;
+  border-bottom: 1px solid var(--line);
+}
+.honors li:first-child { padding-top: 0; }
+.honors li:last-child { border-bottom: 0; }
+.honors strong { color: #31563d; font-size: .91rem; text-align: end; }
+
+footer {
+  padding-block: 1.15rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+@media (max-width: 46rem) {
+  .section { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 36rem) {
+  .cards, .honors li { grid-template-columns: minmax(0, 1fr); }
+  .honors strong { text-align: start; }
+}
+
+@media (max-width: 28rem) {
+  .nav { flex-direction: column; align-items: flex-start; gap: 0; }
+  .links { column-gap: .9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 </style>
+</head>
+<body>
 <header class="top" id="top">
   <nav class="wrap nav" aria-label="主导航">
     <a class="brand" href="#top">ZYTEric</a>
-    <div class="links"><a href="#reading">学习兴趣</a><a href="#practice">工程实践</a><a href="https://github.com/ZYTEric">GitHub</a></div>
+    <div class="links">
+      <a href="#reading">学习兴趣</a>
+      <a href="#practice">工程实践</a>
+      <a href="#awards">荣誉与竞赛</a>
+      <a href="#self-assessment">自我评价</a>
+      <a href="https://github.com/ZYTEric">GitHub</a>
+    </div>
   </nav>
   <div class="wrap hero">
-    <div>
+    <div class="hero-content">
       <p class="eyebrow">北京联合大学 · 物联网工程 · 2025 级</p>
       <h1>赵彦韬</h1>
-      <p>我在读物联网工程，也在自学游戏 Agent。我关注游戏大模型论文，尤其好奇：<strong>当任务需要连续走很多步时，Agent 怎样记住做到哪里，又怎样在操作失败后继续？</strong></p>
+      <p class="hero-intro">我在读物联网工程，也在自学游戏 Agent。我关注游戏大模型论文，尤其好奇：<strong>当任务需要连续走很多步时，Agent 怎样记住做到哪里，又怎样在操作失败后继续？</strong></p>
     </div>
   </div>
 </header>
 <main class="wrap">
-  <section id="reading" aria-labelledby="reading-title">
+  <section class="section" id="reading" aria-labelledby="reading-title">
     <h2 id="reading-title">学习兴趣</h2>
     <div class="research">
       <h3><a href="https://arxiv.org/abs/2611.18397">Gamer · 实时游戏 Agent</a></h3>
@@ -34,7 +225,7 @@ main{padding-block:46px 54px}section+section{margin-top:50px}h2{line-height:1.2;
       <p>平时我玩《原神》《崩坏：星穹铁道》和《绝区零》，也参加过《崩坏：因缘精灵》和《星布谷地》的多次玩家测试，并以创作者的身份体验过《原神》千星奇遇。</p>
     </div>
   </section>
-  <section id="practice" aria-labelledby="practice-title">
+  <section class="section" id="practice" aria-labelledby="practice-title">
     <h2 id="practice-title">工程实践</h2>
     <div class="cards">
       <article class="card">
@@ -55,7 +246,7 @@ main{padding-block:46px 54px}section+section{margin-top:50px}h2{line-height:1.2;
       </article>
     </div>
   </section>
-  <section aria-labelledby="awards-title">
+  <section class="section" id="awards" aria-labelledby="awards-title">
     <h2 id="awards-title">荣誉与竞赛</h2>
     <ul class="honors">
       <li><span>北京联合大学 2025–2026 学年二等奖学金</span></li>
@@ -66,10 +257,11 @@ main{padding-block:46px 54px}section+section{margin-top:50px}h2{line-height:1.2;
       <li><span>第五届北京大学生创新创业大赛</span><strong>市级三等奖</strong></li>
     </ul>
   </section>
-  <section id="self-assessment" aria-labelledby="self-assessment-title">
+  <section class="section" id="self-assessment" aria-labelledby="self-assessment-title">
     <h2 id="self-assessment-title">自我评价</h2>
-    <p>我具备嵌入式开发、软硬件集成和真机联调能力，对游戏大模型和 AI Agent 感兴趣。学习新技术时，我习惯先读文档或论文，再把疑问拆成可以验证的小问题。团队协作中，我会和队友明确分工、对齐接口，并记录调试过程，方便联调和交接。</p>
+    <p class="self-assessment">我具备嵌入式开发、软硬件集成和真机联调能力，对游戏大模型和 AI Agent 感兴趣。学习新技术时，我习惯先读文档或论文，再把疑问拆成可以验证的小问题。团队协作中，我会和队友明确分工、对齐接口，并记录调试过程，方便联调和交接。</p>
   </section>
 </main>
 <footer><div class="wrap">赵彦韬 · <a href="https://github.com/ZYTEric">GitHub / ZYTEric</a></div></footer>
+</body>
 </html>

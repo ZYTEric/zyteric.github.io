@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="赵彦韬，北京联合大学物联网工程本科生。关注游戏 AI、Agent 和人机交互，记录个人项目与工程实践。">
+<meta name="theme-color" content="#14372e">
+<title>赵彦韬 · 个人主页</title>
+<style>
+:root{color-scheme:light;--ink:#192721;--green:#14372e;--muted:#4b6057;--paper:#f5f5ed;--line:#d7dfd3;--lime:#dcf596}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #7d9c37;outline-offset:5px}.wrap{max-width:1080px;padding-inline:28px;margin:auto}.top{background:var(--green);color:#fff}.nav{display:flex;justify-content:space-between;align-items:center;min-height:70px;border-bottom:1px solid #ffffff37;gap:12px}.brand{font-weight:750;text-decoration:none}.links{display:flex;gap:24px;font-size:.92rem}.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:24px;padding-block:68px 76px}.hero p{max-width:580px;margin:0 0 24px;color:#d4e3d9}.eyebrow{color:var(--lime);font-size:.92rem;margin:0 0 12px}.hero h1{font-size:clamp(3rem,9vw,6rem);line-height:1.06;margin:0 0 18px;letter-spacing:-.045em}.hero strong{color:white}.button{display:inline-block;background:var(--lime);color:#172717;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:700}.art{aspect-ratio:1;justify-self:end;width:min(100%,250px);border:1px solid #668274;border-radius:50%;background:radial-gradient(circle at center,#dcf596 0 3%,transparent 3.5% 16%,#82a489 16.3% 16.7%,transparent 17% 31%,#82a489 31.3% 31.7%,transparent 32% 46%,#82a489 46.3% 46.7%,transparent 47%),linear-gradient(90deg,transparent 49.8%,#668274 50%,transparent 50.2%),linear-gradient(transparent 49.8%,#668274 50%,transparent 50.2%);position:relative}.art::after{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--lime);position:absolute;top:26%;left:70%}
+main{padding-block:46px 54px}section+section{margin-top:50px}h2{line-height:1.2;font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 19px}h3{line-height:1.35;margin:0 0 8px;font-size:1.2rem}p{margin:0 0 12px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}.card p{color:var(--muted);font-size:.96rem;margin-bottom:0}.state{font-size:.82rem;color:#3b6337;display:block;margin-bottom:8px}.honors{margin:0;padding:0;list-style:none}.honors li{display:grid;grid-template-columns:1fr auto;gap:14px;border-top:1px solid var(--line);padding:13px 0}.honors strong{color:#31563d}.note{max-width:740px;color:var(--muted)}footer{border-top:1px solid var(--line);padding-block:20px;color:var(--muted);font-size:.9rem}
+@media(max-width:720px){.wrap{padding-inline:20px}.hero{grid-template-columns:1fr;padding-block:46px}.art{display:none}.cards{grid-template-columns:1fr}.links{gap:14px}.honors li{grid-template-columns:1fr;gap:2px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header class="top" id="top">
+  <nav class="wrap nav" aria-label="主导航"><a class="brand" href="#top">ZYTEric</a><div class="links"><a href="#projects">项目</a><a href="#awards">竞赛</a><a href="https://github.com/ZYTEric">GitHub</a></div></nav>
+  <div class="wrap hero">
+    <div><p class="eyebrow">北京联合大学 · 物联网工程 · 2025 级</p><h1>赵彦韬</h1><p>我长期玩米哈游的游戏，最近开始用社区开发 Skills 学做《原神》千星奇遇 UGC。我想弄清楚，<strong>游戏 Agent 怎样读懂当前状态、做出符合规则的决策，以及让玩家感受到这些决策带来的变化。</strong></p><a class="button" href="#projects">查看项目 ↓</a></div>
+    <div class="art" aria-hidden="true"></div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="projects"><h2>项目与实践</h2><div class="cards">
+    <article class="card"><span class="state">个人项目 · 在研</span><h3>《原神》千星奇遇 UGC</h3><p>使用社区封装的开发 Skills 学习编辑器工作流，开始制作自己的 UGC。当前关注触发条件、任务状态和反馈如何组织成可测试的玩法。</p></article>
+    <article class="card"><span class="state">团队项目 · 负责人 / 嵌入式</span><h3>智宠π</h3><p>负责 ESP32-S3 硬件方案与系统集成，组织团队打通固件、Spring Boot 后端与 Vue 3 前端，验证环境上报、面板监控与远程控制。</p></article>
+    <article class="card"><span class="state">开源项目 · 兼容性排查</span><h3><a href="https://github.com/ZYTEric/EncoDeck">EncoDeck</a></h3><p>在 Windows 上复现 OPPO Enco X3 的 LE Audio 单耳出声问题，对照 Android 抓包分析配对流程，并向上游提交<a href="https://github.com/TIANLI0/EncoDeck/pull/17">改动</a>与<a href="https://github.com/TIANLI0/EncoDeck/issues/12">调查记录</a>。</p></article>
+  </div></section>
+  <section id="awards"><h2>竞赛经历</h2><ul class="honors">
+    <li><span>第二届世界人形机器人运动会 · 双机国际标准舞（双机协同华尔兹）</span><strong>第 8 名</strong></li>
+    <li><span>第十九届中国大学生计算机设计大赛 · 智慧农业赛道</span><strong>市级三等奖</strong></li>
+    <li><span>第五届北京大学生创新创业大赛（京彩大创）</span><strong>市级三等奖</strong></li>
+  </ul></section>
+  <section><h2>正在学习</h2><p class="note">我在自学大语言模型在游戏中的应用，尤其是游戏状态表示、NPC 决策与互动、工具调用和评测。现阶段最想做的是用一个小玩法观察 Agent 在不同玩家动作下怎样选择，并记录越权、矛盾决策和响应延迟。</p></section>
+</main>
+<footer><div class="wrap">赵彦韬 · <a href="https://github.com/ZYTEric">GitHub / ZYTEric</a></div></footer>
+</html>
